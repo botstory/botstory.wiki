@@ -1,2 +1,2 @@
 # Reading
-- https://kilianvalkhof.com/2017/chatbots/6-things-i-learned-creating-my-own-messenger-chatbot/ 6 things I learned creating my own Messenger chatbot by @kilianvalkhof (likes and stickers, if you ask people will answer you, natural delay between messages, quickreplies, ngrok for quick and dirty tests)
+- https://kilianvalkhof.com/2017/chatbots/6-things-i-learned-creating-my-own-messenger-chatbot/ 6 things I learned creating my own Messenger chatbot by @kilianvalkhof (*likes and stickers, if you ask people will answer you, natural delay between messages, quickreplies, ngrok for quick and dirty tests*)
