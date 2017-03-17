@@ -1,4 +1,4 @@
-# setup
+# first time
 - [ ] signup to https://dashboard.ngrok.com
 limitation of free plan:
 > HTTP/TCP tunnels on random URLs/ports
