@@ -1,22 +1,22 @@
 # setup
-- [x] signup to https://dashboard.ngrok.com
+- [ ] signup to https://dashboard.ngrok.com
 limitation of free plan:
 > HTTP/TCP tunnels on random URLs/ports
 1 online ngrok process
 4 tunnels per ngrok process
 40 connections / minute
-- [x] install ngrok on your computer https://dashboard.ngrok.com/get-started 
-- [x] create unpublished fb page
-- [x] create unpublished fb bot app https://developers.facebook.com/apps/
-- [x] generate Page Access Token (on fb bot app page)
-- [x] run docker-compose with settings (FB_ACCESS_TOKEN, FB_WEBHOOK_TOKEN and FB_WEBHOOK_URL_SECRET_PART) could but it all in docker-compose-dev.yaml file
-- [x] run ngrok 
+- [ ] install ngrok on your computer https://dashboard.ngrok.com/get-started 
+- [ ] create unpublished fb page
+- [ ] create unpublished fb bot app https://developers.facebook.com/apps/
+- [ ] generate Page Access Token (on fb bot app page)
+- [ ] run docker-compose with settings (FB_ACCESS_TOKEN, FB_WEBHOOK_TOKEN and FB_WEBHOOK_URL_SECRET_PART) could but it all in docker-compose-dev.yaml file
+- [ ] run ngrok 
 ```bash
 ngrok http $(docker-machine ip name-of-your-docker-machine):$(APP-PORT)
 # for example ngrok http 192.168.99.100:8080
 ```
 get url to ngrok app, something like: https://314de3a3.ngrok.io
-- [x] setup Webhooks on bot app page (use FB_WEBHOOK_TOKEN and FB_WEBHOOK_URL_SECRET_PART).
+- [ ] setup Webhooks on bot app page (use FB_WEBHOOK_TOKEN and FB_WEBHOOK_URL_SECRET_PART).
 webhook will be 
 ```bash
 https://314de3a3.ngrok.io/webhook$(FB_WEBHOOK_URL_SECRET_PART)
@@ -24,7 +24,7 @@ https://314de3a3.ngrok.io/webhook$(FB_WEBHOOK_URL_SECRET_PART)
 ```
 
 get status of connection:
-- [x] http://127.0.0.1:4040
+- [ ] http://127.0.0.1:4040
 
 # relaunch 
 each time when we run ngrok, we get new url something like: https://314de3a3.ngrok.io
