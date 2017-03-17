@@ -27,7 +27,7 @@ get status of connection:
 - [ ] http://127.0.0.1:4040
 
 # relaunch 
-actually on mac os ngrok still work after sleep. so there is no much sense to relaunch it, but never the less sometime it could be useful.
+*actually on mac os ngrok still work after sleep. so there is no much sense to relaunch it, but never the less sometime it could be useful.*
 
 each time when we run ngrok, we get new url something like: https://314de3a3.ngrok.io
 so we should update webhook on fb as well (TODO: could we create script for that?)
