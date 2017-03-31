@@ -1,0 +1,1 @@
+- <https://en.wikipedia.org/wiki/Placeholder_name> - could be used as mock names or situations
