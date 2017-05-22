@@ -1,0 +1,2 @@
+- [Why do chatbots suck?](https://techcrunch.com/2016/05/29/why-do-chatbots-suck/) by Faisal Khalid
+- [Facebook Chatbots Are Frustrating and Useless](http://gizmodo.com/facebook-messenger-chatbots-are-more-frustrating-than-h-1770732045) by Darren Orf
