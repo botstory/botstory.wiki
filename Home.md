@@ -1,9 +1,9 @@
 # Examples
 
 ## Related topics
+- [Machine Learning for ChatBots](machine-learning-for-chatbots)
 - [Read–Eval–Print Loop (REPL](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop). Chatbot could be consider like REPL environment.
 - [When bot fails](when-bot-fails)
-- [Machine Learning for ChatBots](machine-learning-for-chatbots)
 
 ## Misconceptions of Platforms
 - [Misconceptions of Fb Messenger](misconception-of-fb-messenger) 
