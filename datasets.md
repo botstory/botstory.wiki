@@ -1,1 +1,3 @@
 - Stanford Question Answering Dataset (SQuAD) - [SQuAD: 100,000+ Questions for Machine Comprehension of Text https://arxiv.org/abs/1606.05250](https://arxiv.org/abs/1606.0525)
+  - http://parl.ai/static/docs/tasks.html#squad
+  - https://github.com/aleSuglia/squadgym Environment that can be used to evaluate reasoning capabilities of artificial agents
