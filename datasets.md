@@ -1,0 +1,1 @@
+- Stanford Question Answering Dataset (SQuAD) - [SQuAD: 100,000+ Questions for Machine Comprehension of Text https://arxiv.org/abs/1606.05250](https://arxiv.org/abs/1606.0525)
